@@ -1,0 +1,23 @@
+{
+  "name": "fb-ads-intelligence",
+  "version": "1.0.0",
+  "description": "Motor de Inteligencia Competitiva: minera a Biblioteca de Anuncios do Facebook via Apify, filtra criativos validados (escalados) e gera um dashboard premium com analise de copy por IA (Claude).",
+  "type": "module",
+  "scripts": {
+    "scrape": "node src/scrape.js",
+    "analyze": "node src/analyze.js",
+    "report": "node src/report.js",
+    "serve": "node src/serve.js",
+    "demo": "node src/demo.js && node src/analyze.js && node src/report.js",
+    "all": "node src/scrape.js && node src/analyze.js && node src/report.js && node src/serve.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.40.0",
+    "apify-client": "^2.9.0",
+    "dotenv": "^16.4.5",
+    "open": "^10.1.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,7 @@
+node_modules/
+.env
+data/raw-ads.json
+data/analyzed-ads.json
+report.html
+*.log
+.DS_Store
